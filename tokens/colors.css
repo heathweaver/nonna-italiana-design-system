@@ -1,0 +1,75 @@
+/* Nonna Italiana — Color tokens
+   Committed direction: content-first, white ground, near-black ink,
+   very light "garden" green as the single UI accent. Food photography
+   supplies the real color. Categorical food hues are used sparingly
+   (course dots, source badges) and never as chrome. */
+:root {
+  /* Ink (text) */
+  --ink-900: #141414;   /* strongest / pure action text */
+  --ink-800: #1b1f1a;   /* primary text (warm near-black) */
+  --ink-700: #242424;   /* body / step prose */
+  --ink-600: #3a3f37;   /* secondary body */
+  --ink-500: #5a6155;   /* labels, muted headings */
+  --ink-400: #6d6d6d;   /* meta text */
+  --ink-350: #7c837a;   /* meta, hints */
+  --ink-300: #8a9085;   /* secondary-language subtitle */
+  --ink-200: #9aa094;   /* faint / placeholder / disabled */
+
+  /* Surfaces */
+  --surface-page: #F6F8F1;   /* app background */
+  --surface-card: #ffffff;   /* cards, sheets, primary ground */
+  --surface-band: #F4F6EF;   /* header band, subtle sections */
+  --surface-input: #F7F9F3;  /* inputs, add-item fields */
+  --surface-sunken: #efeeec; /* image placeholder ground */
+
+  /* Hairlines / dividers (light → lighter) */
+  --line-strong: #D8E0CD;
+  --line-300: #E4E9DC;
+  --line-200: #E9EDE1;
+  --line-100: #EEF1EA;
+  --line-neutral: #ececec;   /* neutral hairline on pure white */
+  --line-field: #e0e0e0;     /* control borders */
+
+  /* Garden green — the single UI accent */
+  --green-700: #3C6432;   /* pressed / hover-dark, strong label */
+  --green-600: #4B7A3F;   /* primary action, active tab, links */
+  --green-400: #7c9a6f;   /* uppercase eyebrow labels */
+  --green-tint: #EDF3E4;  /* pill, tips panel, selected chip bg */
+
+  /* Warm caution (low-confidence flags in intake) */
+  --amber-600: #B98B2E;
+  --amber-tint: #FBF1DD;
+  --amber-ring: #C7A24E;
+
+  /* Categorical food hues — courses, source badges only. Light, muted. */
+  --food-tomato: #C05C43;
+  --food-leaf:   #7BA24B;
+  --food-squash: #E0A93B;
+  --food-plum:   #7A4A6E;
+
+  /* Family avatars */
+  --avatar-s-bg: #EDF3E4; --avatar-s-fg: #3C6432;
+  --avatar-h-bg: #F1E3DF; --avatar-h-fg: #a04b36;
+  --avatar-k-bg: #EAE7DF; --avatar-k-fg: #6d6d6d;
+
+  /* Semantic aliases (use these in components) */
+  --text-primary: var(--ink-800);
+  --text-body: var(--ink-700);
+  --text-secondary: var(--ink-500);
+  --text-meta: var(--ink-400);
+  --text-faint: var(--ink-200);
+  --text-subtitle: var(--ink-300);   /* EN-secondary recipe subtitle */
+  --text-on-accent: #ffffff;
+
+  --accent: var(--green-600);
+  --accent-press: var(--green-700);
+  --accent-tint: var(--green-tint);
+  --eyebrow: var(--green-400);
+
+  --action-bg: var(--green-600);
+  --action-bg-press: var(--green-700);
+  --action-fg: #ffffff;
+
+  --link: var(--green-700);
+  --divider: var(--line-200);
+}

@@ -1,0 +1,49 @@
+/* Nonna Italiana — Typography tokens
+   System-native stack (SF / Segoe / Helvetica) — legibility over character.
+   Hierarchy comes from SIZE and WEIGHT, never a display serif. */
+:root {
+  --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+  /* Weights (the only five used) */
+  --w-regular: 400;
+  --w-medium: 500;
+  --w-semi: 600;
+  --w-heavy: 650;   /* section headings — heavier than semibold, lighter than bold */
+  --w-bold: 700;
+
+  /* Type scale (px). Names describe role, not size. */
+  --t-display: 44px;      /* desktop recipe title */
+  --t-title: 34px;        /* page H1 (website "This week") */
+  --t-title-sm: 29px;     /* mobile recipe title */
+  --t-headline: 22px;     /* meal-row dish title */
+  --t-section: 19px;      /* section H2 (Ingredients, Method, Reviews) */
+  --t-lead: 17px;         /* desktop intro / lead paragraph */
+  --t-step: 16px;         /* method step prose */
+  --t-body: 15px;         /* body copy */
+  --t-list: 14.5px;       /* ingredient / grocery rows */
+  --t-meta: 13.5px;       /* meta, hints */
+  --t-caption: 13px;      /* small captions */
+  --t-label: 12px;        /* uppercase eyebrow labels */
+  --t-badge: 11px;        /* pills, source badges */
+  --t-micro: 10.5px;      /* placeholder / photo labels */
+
+  /* Line heights */
+  --lh-tight: 1.06;   /* large titles */
+  --lh-snug: 1.15;    /* headlines */
+  --lh-body: 1.55;    /* prose */
+  --lh-relaxed: 1.6;  /* step prose */
+
+  /* Letter spacing */
+  --ls-display: -0.025em;  /* large titles tighten */
+  --ls-title: -0.02em;
+  --ls-tight: -0.01em;
+  --ls-normal: 0;
+  --ls-eyebrow: 0.06em;    /* uppercase labels */
+  --ls-eyebrow-wide: 0.09em;
+
+  /* Semantic text roles */
+  --heading-weight: var(--w-heavy);
+  --title-weight: var(--w-bold);
+  --label-transform: uppercase;
+}

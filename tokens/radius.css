@@ -1,0 +1,16 @@
+/* Nonna Italiana — Radius scale (px)
+   Borderless, image-forward surfaces. Radii are gentle and consistent per role,
+   NOT a single uniform value slapped on everything. */
+:root {
+  --r-badge: 5px;    /* source badges, tiny chips */
+  --r-check: 6px;    /* checkbox squares */
+  --r-thumb: 7px;    /* small image thumbnails */
+  --r-control: 8px;  /* buttons-small, inputs, segmented control */
+  --r-field: 10px;   /* larger inputs, tip panels */
+  --r-panel: 11px;   /* feedback / tips panels */
+  --r-card: 12px;    /* image cards, meal rows */
+  --r-action: 13px;  /* primary CTA (mobile) */
+  --r-media: 14px;   /* hero image, review form */
+  --r-sheet: 26px;   /* phone frame / bottom sheet */
+  --r-pill: 999px;   /* pills, avatars, time chips, segmented toggles */
+}

@@ -1,0 +1,19 @@
+/* Nonna Italiana — Motion tokens
+   Calm and functional. Real press feedback only — NO panel fades, NO reveals,
+   NO bounce or elastic easing. Extra motion reads as machine-made here. */
+:root {
+  --ease-standard: ease;              /* the only easing */
+  --dur-press: 0.12s;                 /* tap/press state change */
+  --dur-state: 0.18s;                 /* approve/dim, chip select */
+  --dur-fill: 0.2s;                   /* progress bar width */
+
+  /* Press feedback = background shift (and nothing else). */
+  --press-darken: var(--green-700);   /* primary action press */
+  --press-tint: #f2f2f2;              /* neutral control press */
+  --press-tint-green: var(--green-tint);
+}
+
+/* Respect reduced motion everywhere. */
+@media (prefers-reduced-motion: reduce) {
+  * { transition: none !important; animation: none !important; }
+}

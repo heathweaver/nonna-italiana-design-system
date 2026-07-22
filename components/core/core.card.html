@@ -1,0 +1,58 @@
+<!-- @dsCard group="Components" viewport="700x300" name="Core primitives" subtitle="Button, Tag, SegmentedToggle, Stepper, Tabs, ChecklistItem" -->
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../../styles.css">
+<script crossorigin src="https://unpkg.com/react@18/umd/react.production.min.js"></script>
+<script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js"></script>
+<script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+<script src="../../_ds_bundle.js"></script>
+<style>
+  body{margin:0;font-family:var(--font-sans);background:var(--surface-card);color:var(--ink-800);padding:22px}
+  .grid{display:flex;flex-wrap:wrap;gap:28px;align-items:flex-start}
+  .cell{display:flex;flex-direction:column;gap:9px}
+  .cap{font-family:var(--font-mono);font-size:10px;color:var(--ink-300)}
+  .row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+</style></head>
+<body>
+<div id="root"></div>
+<script type="text/babel">
+  // The bundle namespace is assigned by the compiler; find whichever global exports Button.
+  const NS = Object.values(window).find(v => v && typeof v === "object" && v.Button && v.Tabs) || {};
+  const { Button, Tag, SegmentedToggle, Stepper, Tabs, ChecklistItem } = NS;
+  function Demo(){
+    const [lang,setLang] = React.useState("it");
+    const [srv,setSrv] = React.useState(8);
+    const [tab,setTab] = React.useState("menu");
+    const [done,setDone] = React.useState(false);
+    return (
+      <div className="grid">
+        <div className="cell"><span className="cap">Button</span>
+          <div className="row">
+            <Button variant="primary" size="sm">Inizia</Button>
+            <Button variant="secondary" size="sm">Approva tutto</Button>
+            <Button variant="ghost" size="sm">+ Aggiungi</Button>
+          </div>
+        </div>
+        <div className="cell"><span className="cap">Tag</span>
+          <div className="row">
+            <Tag tone="category">Bread · Veneto</Tag>
+            <Tag tone="caution">da verificare</Tag>
+            <Tag tone="neutral">generato</Tag>
+          </div>
+        </div>
+        <div className="cell"><span className="cap">SegmentedToggle</span>
+          <SegmentedToggle options={[{value:"it",label:"IT"},{value:"en",label:"EN"}]} value={lang} onChange={setLang}/>
+        </div>
+        <div className="cell"><span className="cap">Stepper</span>
+          <Stepper value={srv} onChange={setSrv}/>
+        </div>
+        <div className="cell" style={{minWidth:260}}><span className="cap">Tabs</span>
+          <Tabs uppercase tabs={[{value:"menu",label:"Menu"},{value:"grocery",label:"Spesa"},{value:"prep",label:"Prep"}]} value={tab} onChange={setTab}/>
+        </div>
+        <div className="cell" style={{minWidth:240}}><span className="cap">ChecklistItem</span>
+          <ChecklistItem name="Pomodorini" qty="400 g" badge="L" checked={done} onToggle={()=>setDone(!done)}/>
+        </div>
+      </div>
+    );
+  }
+  ReactDOM.createRoot(document.getElementById("root")).render(<Demo/>);
+</script>
+</body></html>

@@ -1,0 +1,8 @@
+/* Nonna Italiana — global CSS entry point.
+   Consumers link THIS file. It only @imports token files (no inline rules).
+   There are no @font-face rules: the system fully relies on the native font stack. */
+@import "./tokens/colors.css";
+@import "./tokens/typography.css";
+@import "./tokens/spacing.css";
+@import "./tokens/radius.css";
+@import "./tokens/motion.css";

@@ -1,0 +1,38 @@
+/* Nonna Italiana — Spacing scale (px)
+   Content-first layouts lean on whitespace. Values map to what the screens use. */
+:root {
+  --sp-1: 2px;
+  --sp-2: 4px;
+  --sp-3: 6px;
+  --sp-4: 8px;
+  --sp-5: 10px;
+  --sp-6: 12px;
+  --sp-7: 14px;
+  --sp-8: 16px;
+  --sp-9: 18px;
+  --sp-10: 20px;
+  --sp-11: 22px;
+  --sp-12: 24px;
+  --sp-13: 26px;
+  --sp-14: 28px;
+  --sp-16: 32px;
+  --sp-18: 36px;
+  --sp-20: 40px;
+  --sp-22: 44px;
+  --sp-24: 48px;
+  --sp-28: 56px;
+  --sp-32: 64px;
+
+  /* Common gutters */
+  --gutter-mobile: 20px;    /* phone screen side padding */
+  --gutter-desktop: 40px;   /* web page side padding */
+  --gutter-desktop-lg: 48px;
+
+  /* Content measures */
+  --measure-prose: 600px;   /* max width for step / prose text */
+  --measure-list: 560px;    /* grocery / single-column lists */
+  --measure-page: 1080px;   /* website content column */
+  --measure-recipe: 1040px; /* desktop recipe column */
+  --measure-intake: 860px;  /* intake review column */
+  --phone-width: 390px;     /* mobile frame */
+}
